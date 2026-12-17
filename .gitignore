@@ -1,0 +1,9 @@
+.venv/
+venv/
+62/
+__pycache__/
+*.pyc
+data/*.jsonl
+data/test_SEALED.csv
+models/finetuned_model/
+*.joblib
